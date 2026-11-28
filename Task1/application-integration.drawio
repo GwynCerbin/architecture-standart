@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="integration" name="Открытие депозита">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1140" pageHeight="850" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cc" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#ffcccc;strokeColor=#36393d;" value="Система кол-центра" vertex="1">
+          <mxGeometry height="42" width="200" x="900" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="abs" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#cce5ff;strokeColor=#36393d;" value="АБС" vertex="1">
+          <mxGeometry height="66" width="745" x="355" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="mail" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#cdeb8b;strokeColor=#36393d;" value="Электронная почта" vertex="1">
+          <mxGeometry height="102" width="180" x="330" y="563" as="geometry" />
+        </mxCell>
+        <mxCell id="excel" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=14;fillColor=#eeeeee;strokeColor=#36393d;" value="Excel" vertex="1">
+          <mxGeometry height="55" width="205" x="784" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="gYdKAbFLZZWuN8CHoAx4-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;labelPerimeter=1;" value="Сотрудник фронт-офиса" vertex="1">
+          <mxGeometry height="60" width="30" x="175" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="gYdKAbFLZZWuN8CHoAx4-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;labelPerimeter=1;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="30" x="175" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gYdKAbFLZZWuN8CHoAx4-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;labelPerimeter=1;" value="Оператор кол-центра" vertex="1">
+          <mxGeometry height="60" width="30" x="615" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gYdKAbFLZZWuN8CHoAx4-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;labelPerimeter=1;" value="Сотрудник депозитного бэк-офиса" vertex="1">
+          <mxGeometry height="60" width="30" x="615" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="gYdKAbFLZZWuN8CHoAx4-7" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;labelPerimeter=1;" value="Сотрудник отдела кредитования" vertex="1">
+          <mxGeometry height="60" width="30" x="985" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="client-op" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-3" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-5" value="Звонок до визита в отделение">
+          <mxGeometry relative="1" x="-0.03902" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="op-cc" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-5" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="cc" value="Регистрация обращения">
+          <mxGeometry relative="1" x="-0.01961" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cc-abs" edge="1" parent="1" source="cc" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;entryX=0.8657718120805369;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="abs" value="Обращение клиента">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="abs-client" edge="1" parent="1" source="abs" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.15;exitY=0;entryX=1;entryY=0.7;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-3" value="СМС со ставкой и приглашением в отделение">
+          <mxGeometry relative="1" x="-0.44509" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="466.75" y="155" />
+              <mxPoint x="248" y="155" />
+              <mxPoint x="248" y="82" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="client-front" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-3" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-1" value="Заявка в отделении,&#10;подтверждение открытия,&#10;подписанные документы">
+          <mxGeometry relative="1" x="0.08411" as="geometry">
+            <mxPoint x="12" as="offset" />
+            <Array as="points">
+              <mxPoint x="70" y="70" />
+              <mxPoint x="70" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="front-client" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-1" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;entryX=1;entryY=0.92;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-3" value="Условия вклада,&#10;документы на подпись">
+          <mxGeometry relative="1" x="0.16685" as="geometry">
+            <mxPoint x="-7" as="offset" />
+            <Array as="points">
+              <mxPoint x="190" y="310" />
+              <mxPoint x="240" y="310" />
+              <mxPoint x="240" y="95.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="front-abs" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-1" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="abs" value="Открытие депозита,&#10;загрузка подписанных&#10;документов">
+          <mxGeometry relative="1" x="0.26384" as="geometry">
+            <mxPoint x="8" as="offset" />
+            <Array as="points">
+              <mxPoint x="325" y="395" />
+              <mxPoint x="325" y="238" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="back-abs" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-6" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;entryX=0.3691275167785235;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="abs" value="Обработка обращения&#10;и ввод ставки в АБС">
+          <mxGeometry relative="1" x="0.02128" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-abs" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-7" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;entryX=0.8657718120805369;entryY=1;exitPerimeter=0;entryPerimeter=0;" target="abs" value="Оценка риска банка по клиенту&#10;в кредитном разделе АБС">
+          <mxGeometry relative="1" x="0.02128" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="front-mail" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-1" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0;exitY=0.8;entryX=0;entryY=0.25;exitPerimeter=0;entryPerimeter=0;" target="mail" value="Без предварительного звонка —&#10;запрос ставки в бэк-офис">
+          <mxGeometry relative="1" x="-0.2888" as="geometry">
+            <mxPoint x="62" as="offset" />
+            <Array as="points">
+              <mxPoint x="97" y="413" />
+              <mxPoint x="97" y="588.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mail-front" edge="1" parent="1" source="mail" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0;exitY=0.82;entryX=1;entryY=0.9;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-1" value="Ответ бэк-офиса&#10;со ставкой">
+          <mxGeometry relative="1" x="-0.18534" as="geometry">
+            <mxPoint x="4" as="offset" />
+            <Array as="points">
+              <mxPoint x="269" y="646.64" />
+              <mxPoint x="269" y="419" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="back-mail" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-6" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;entryX=0.72;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="mail" value="Запрос оценки риска в отдел кредитования;&#10;ответ со ставкой в отделение">
+          <mxGeometry relative="1" x="0.49907" as="geometry">
+            <mxPoint x="-17.6" y="-11" as="offset" />
+            <Array as="points">
+              <mxPoint x="492" y="395" />
+              <mxPoint x="492" y="482" />
+              <mxPoint x="459.6" y="482" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mail-back" edge="1" parent="1" source="mail" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=0;entryY=0.85;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-6" value="Запрос из отделения, файл ставок&#10;и оценка риска от кредитования">
+          <mxGeometry relative="1" x="-0.05611" as="geometry">
+            <mxPoint x="10" as="offset" />
+            <Array as="points">
+              <mxPoint x="570" y="614" />
+              <mxPoint x="570" y="416" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="back-excel" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-6" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=0.22;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="excel" value="При крупном остатке — расчёт&#10;спецставки по оценке риска">
+          <mxGeometry relative="1" x="0.49585" as="geometry">
+            <mxPoint x="1.9" as="offset" />
+            <Array as="points">
+              <mxPoint x="829.1" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-excel" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-7" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;entryX=0.84;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="excel" value="Ежедневный расчёт&#10;депозитных ставок">
+          <mxGeometry relative="1" x="0.46336" as="geometry">
+            <mxPoint x="38.8" as="offset" />
+            <Array as="points">
+              <mxPoint x="956.2" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="credit-mail" edge="1" parent="1" source="gYdKAbFLZZWuN8CHoAx4-7" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;entryX=1;entryY=0.77;exitPerimeter=0;entryPerimeter=0;" target="mail" value="Ежедневный Excel-файл со ставками;&#10;по запросу — оценка риска клиента">
+          <mxGeometry relative="1" x="0.33204" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1095" y="395" />
+              <mxPoint x="1095" y="679" />
+              <mxPoint x="555" y="679" />
+              <mxPoint x="555" y="641.54" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mail-credit" edge="1" parent="1" source="mail" style="edgeStyle=none;rounded=0;html=0;endArrow=classic;endFill=1;fontSize=11;labelBackgroundColor=default;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;entryX=1;entryY=0.25;exitPerimeter=0;entryPerimeter=0;" target="gYdKAbFLZZWuN8CHoAx4-7" value="Запрос бэк-офиса на оценку риска для специальной ставки">
+          <mxGeometry relative="1" x="-0.2973" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="420" y="747" />
+              <mxPoint x="1122" y="747" />
+              <mxPoint x="1122" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
