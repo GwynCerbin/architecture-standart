@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" version="24.8.4" pages="2">
+  <diagram id="1zcTAVt1k4KSup7FvAfL" name="Roadmap">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="3444" pageHeight="2606" math="0" shadow="0">
+      <root>
+        <mxCell id="3D7FDG2aXA9G618_Kong-0" />
+        <mxCell id="3D7FDG2aXA9G618_Kong-1" parent="3D7FDG2aXA9G618_Kong-0" />
+        <mxCell id="annual-title" value="Депозиты банка «Стандарт» · Годовой план" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="3D7FDG2aXA9G618_Kong-1">
+          <mxGeometry as="geometry" x="20" y="10" width="3120" height="50" />
+        </mxCell>
+        <mxCell id="annual-q1" value="Q1 · М1–М3" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="3D7FDG2aXA9G618_Kong-1">
+          <mxGeometry as="geometry" x="304" y="70" width="774" height="48" />
+        </mxCell>
+        <mxCell id="annual-q2" value="Q2 · М4–М6" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="3D7FDG2aXA9G618_Kong-1">
+          <mxGeometry as="geometry" x="1084" y="70" width="774" height="48" />
+        </mxCell>
+        <mxCell id="annual-q3" value="Q3 · М7–М9" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="3D7FDG2aXA9G618_Kong-1">
+          <mxGeometry as="geometry" x="1864" y="70" width="774" height="48" />
+        </mxCell>
+        <mxCell id="annual-q4" value="Q4 · М10–М12" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="3D7FDG2aXA9G618_Kong-1">
+          <mxGeometry as="geometry" x="2644" y="70" width="774" height="48" />
+        </mxCell>
+        <mxCell id="annual-lane0" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="129" width="3120" height="190" />
+        </mxCell>
+        <mxCell id="annual-sys0" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Владельцы продуктов и&lt;br&gt;команды банка">
+          <mxGeometry as="geometry" x="20" y="129" width="274" height="190" />
+        </mxCell>
+        <mxCell id="annual-t17" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t17&quot;&gt;T17&lt;/a&gt; · Согласовать правила продуктов и роли">
+          <mxGeometry as="geometry" x="308" y="141" width="434" height="78" />
+        </mxCell>
+        <mxCell id="annual-t27" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t27&quot;&gt;T27&lt;/a&gt; · Утвердить правила автоматического открытия">
+          <mxGeometry as="geometry" x="1868" y="141" width="512" height="78" />
+        </mxCell>
+        <mxCell id="annual-t14" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t14&quot;&gt;T14&lt;/a&gt; · Согласовать&lt;br&gt;контракты и файлы&lt;br&gt;сверки">
+          <mxGeometry as="geometry" x="308" y="225" width="252" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane1" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="331" width="3120" height="274" />
+        </mxCell>
+        <mxCell id="annual-sys1" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сервис депозитов · каталог и&lt;br&gt;ставки">
+          <mxGeometry as="geometry" x="20" y="331" width="274" height="274" />
+        </mxCell>
+        <mxCell id="annual-t19" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t19&quot;&gt;T19&lt;/a&gt; · Опубликовать каталог вкладов">
+          <mxGeometry as="geometry" x="568" y="343" width="512" height="78" />
+        </mxCell>
+        <mxCell id="annual-t28" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t28&quot;&gt;T28&lt;/a&gt; · Рассчитать ставки и опубликовать общие условия">
+          <mxGeometry as="geometry" x="2076" y="343" width="694" height="78" />
+        </mxCell>
+        <mxCell id="annual-t1" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t1&quot;&gt;T1&lt;/a&gt; · Подбор общих ставок">
+          <mxGeometry as="geometry" x="568" y="427" width="278" height="78" />
+        </mxCell>
+        <mxCell id="annual-t2" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t2&quot;&gt;T2&lt;/a&gt; · API ставок для CRM">
+          <mxGeometry as="geometry" x="854" y="427" width="252" height="78" />
+        </mxCell>
+        <mxCell id="annual-t3" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t3&quot;&gt;T3&lt;/a&gt; · Импорт каталога и надёжная передача&lt;br&gt;желаемых версий">
+          <mxGeometry as="geometry" x="698" y="511" width="447" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane2" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="617" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys2" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сервис заявок">
+          <mxGeometry as="geometry" x="20" y="617" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t20" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t20&quot;&gt;T20&lt;/a&gt; · Принять и доставить заявку">
+          <mxGeometry as="geometry" x="1088" y="629" width="512" height="78" />
+        </mxCell>
+        <mxCell id="annual-t30" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t30&quot;&gt;T30&lt;/a&gt; · Связать согласие клиента с командой&lt;br&gt;открытия">
+          <mxGeometry as="geometry" x="2648" y="629" width="439" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane3" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="735" width="3120" height="190" />
+        </mxCell>
+        <mxCell id="annual-sys3" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Инфраструктура и Kafka">
+          <mxGeometry as="geometry" x="20" y="735" width="274" height="190" />
+        </mxCell>
+        <mxCell id="annual-t18" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t18&quot;&gt;T18&lt;/a&gt; · Подготовить интернет-банк и депозитные сервисы в двух ЦОД">
+          <mxGeometry as="geometry" x="464" y="747" width="616" height="78" />
+        </mxCell>
+        <mxCell id="annual-t25" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t25&quot;&gt;T25&lt;/a&gt; · Испытать потерю каждого ЦОД на пике">
+          <mxGeometry as="geometry" x="1426" y="747" width="408" height="78" />
+        </mxCell>
+        <mxCell id="annual-t33" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t33&quot;&gt;T33&lt;/a&gt; · Проверить пик автоматических открытий">
+          <mxGeometry as="geometry" x="2778" y="747" width="499" height="78" />
+        </mxCell>
+        <mxCell id="annual-t10" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t10&quot;&gt;T10&lt;/a&gt; · Топик выгрузок и права Kafka">
+          <mxGeometry as="geometry" x="568" y="831" width="356" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane4" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="937" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys4" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сайт банка">
+          <mxGeometry as="geometry" x="20" y="937" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t21" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t21&quot;&gt;T21&lt;/a&gt; · Добавить каталог и заявку на звонок">
+          <mxGeometry as="geometry" x="828" y="949" width="642" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane5" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1055" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys5" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Интернет-банк">
+          <mxGeometry as="geometry" x="20" y="1055" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t22" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t22&quot;&gt;T22&lt;/a&gt; · Оформить заявку в интернет-банке">
+          <mxGeometry as="geometry" x="828" y="1067" width="720" height="78" />
+        </mxCell>
+        <mxCell id="annual-t31" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t31&quot;&gt;T31&lt;/a&gt; · Завершить открытие в интернет-банке">
+          <mxGeometry as="geometry" x="2518" y="1067" width="694" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane6" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1173" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys6" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="АБС и СМС-шлюз">
+          <mxGeometry as="geometry" x="20" y="1173" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t24" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t24&quot;&gt;T24&lt;/a&gt; · Проверить согласие, открыть вклад в АБС и отправить СМС">
+          <mxGeometry as="geometry" x="698" y="1185" width="798" height="78" />
+        </mxCell>
+        <mxCell id="annual-t29" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t29&quot;&gt;T29&lt;/a&gt; · Открывать продукт в АБС по команде">
+          <mxGeometry as="geometry" x="2258" y="1185" width="772" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane7" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1291" width="3120" height="190" />
+        </mxCell>
+        <mxCell id="annual-sys7" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="CRM банковского кол-центра">
+          <mxGeometry as="geometry" x="20" y="1291" width="274" height="190" />
+        </mxCell>
+        <mxCell id="annual-t5" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t5&quot;&gt;T5&lt;/a&gt; · Вызов API каталога из CRM">
+          <mxGeometry as="geometry" x="828" y="1303" width="408" height="78" />
+        </mxCell>
+        <mxCell id="annual-t6" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t6&quot;&gt;T6&lt;/a&gt; · Подбор ставки на&lt;br&gt;экране оператора">
+          <mxGeometry as="geometry" x="1244" y="1303" width="265" height="78" />
+        </mxCell>
+        <mxCell id="annual-t23" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t23&quot;&gt;T23&lt;/a&gt; · Доставить обращение оператору CRM">
+          <mxGeometry as="geometry" x="828" y="1387" width="564" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane8" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1493" width="3120" height="274" />
+        </mxCell>
+        <mxCell id="annual-sys8" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сервис депозитов · доставка&lt;br&gt;и сверка">
+          <mxGeometry as="geometry" x="20" y="1493" width="274" height="274" />
+        </mxCell>
+        <mxCell id="annual-t13" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t13&quot;&gt;T13&lt;/a&gt; · Доставлять целые группы по очереди&lt;br&gt;через outbox">
+          <mxGeometry as="geometry" x="724" y="1505" width="434" height="78" />
+        </mxCell>
+        <mxCell id="annual-t11" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t11&quot;&gt;T11&lt;/a&gt; · Сверка двух отчётов и&lt;br&gt;исправление">
+          <mxGeometry as="geometry" x="1192" y="1505" width="317" height="78" />
+        </mxCell>
+        <mxCell id="annual-t4" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t4&quot;&gt;T4&lt;/a&gt; · Выгрузка CSV из Kafka на SFTP">
+          <mxGeometry as="geometry" x="633" y="1589" width="707" height="78" />
+        </mxCell>
+        <mxCell id="annual-t12" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t12&quot;&gt;T12&lt;/a&gt; · Кандидаты сверки и&lt;br&gt;история отчётов">
+          <mxGeometry as="geometry" x="880" y="1673" width="304" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane9" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1779" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys9" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Система партнёрского&lt;br&gt;кол-центра">
+          <mxGeometry as="geometry" x="20" y="1779" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t7" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t7&quot;&gt;T7&lt;/a&gt; · Настроить права&lt;br&gt;SFTP">
+          <mxGeometry as="geometry" x="568" y="1791" width="252" height="78" />
+        </mxCell>
+        <mxCell id="annual-t8" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t8&quot;&gt;T8&lt;/a&gt; · Импорт пакетов, квитанции и полные отчёты">
+          <mxGeometry as="geometry" x="828" y="1791" width="512" height="78" />
+        </mxCell>
+        <mxCell id="annual-t9" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t9&quot;&gt;T9&lt;/a&gt; · Поиск и свежесть&lt;br&gt;ставок">
+          <mxGeometry as="geometry" x="1348" y="1791" width="252" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane10" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1897" width="3120" height="106" />
+        </mxCell>
+        <mxCell id="annual-sys10" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Фронт-офис / отделения">
+          <mxGeometry as="geometry" x="20" y="1897" width="274" height="106" />
+        </mxCell>
+        <mxCell id="annual-t32" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t32&quot;&gt;T32&lt;/a&gt; · Оформить вклад силами фронт-офиса">
+          <mxGeometry as="geometry" x="2518" y="1909" width="694" height="78" />
+        </mxCell>
+        <mxCell id="annual-lane11" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="2015" width="3120" height="190" />
+        </mxCell>
+        <mxCell id="annual-sys11" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Эксплуатация и совместная&lt;br&gt;приёмка">
+          <mxGeometry as="geometry" x="20" y="2015" width="274" height="190" />
+        </mxCell>
+        <mxCell id="annual-t15" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t15&quot;&gt;T15&lt;/a&gt; · Мониторинг, начальная загрузка и&lt;br&gt;сверка">
+          <mxGeometry as="geometry" x="1283" y="2027" width="364" height="78" />
+        </mxCell>
+        <mxCell id="annual-t16" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t16&quot;&gt;T16&lt;/a&gt; ·&lt;br&gt;Приёмка&lt;br&gt;ставок">
+          <mxGeometry as="geometry" x="1660" y="2027" width="135" height="78" />
+        </mxCell>
+        <mxCell id="annual-t34" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t34&quot;&gt;T34&lt;/a&gt; · Выпуск целевого процесса&lt;br&gt;в М12">
+          <mxGeometry as="geometry" x="3116" y="2027" width="304" height="78" />
+        </mxCell>
+        <mxCell id="annual-t26" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t26&quot;&gt;T26&lt;/a&gt; · Выпуск MVP в М6">
+          <mxGeometry as="geometry" x="1608" y="2111" width="252" height="78" />
+        </mxCell>
+        <mxCell id="annual-notes" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" value="Зависимости и условия перехода · &lt;a href=&quot;roadmap-tasks.md&quot;&gt;Общий список задач&lt;/a&gt;">
+          <mxGeometry as="geometry" x="20" y="2217" width="3120" height="44" />
+        </mxCell>
+        <mxCell id="annual-note0" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="М1–М3. В М1 согласовать поля обмена T14 и роли T17. К концу М2 T19 выдаёт первую тестовую публикацию для T1. К концу М3 T13 принимает команду от T3.">
+          <mxGeometry as="geometry" x="20" y="2262" width="3394" height="52" />
+        </mxCell>
+        <mxCell id="annual-note1" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="М4–М5. В М4 T20 открывает тестовый маршрут с сайта в CRM для T21 и T23. В начале М5 доступен маршрут интернет-банка с СМС, Kafka и статусом АБС для T22, T24 и нагрузки T25.">
+          <mxGeometry as="geometry" x="20" y="2316" width="3394" height="52" />
+        </mxCell>
+        <mxCell id="annual-note2" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="М6. T26 проверяет оба продукта, ручную обработку, повторное согласие на изменившиеся условия и две СМС. Для сайта сохраняется визит в отделение. К выпуску нужны приёмка T16, испытания T25 по критериям T17 и проверка контрактов командами-потребителями.">
+          <mxGeometry as="geometry" x="20" y="2370" width="3394" height="52" />
+        </mxCell>
+        <mxCell id="annual-note3" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="М7–М11. T27 поэтапно согласует источники, правила и контрольные примеры для T28 и T29. До пилота сверяют расчёт ставок с примерами бэк-офиса. В М11 T30 соединяет расчёт, согласие и открытие в АБС.">
+          <mxGeometry as="geometry" x="20" y="2424" width="3394" height="52" />
+        </mxCell>
+        <mxCell id="annual-note4" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="М12. После T31–T33 проверить автоматическое открытие обоих продуктов, оформление вклада фронт-офисом и появление рассчитанной общей ставки в обеих CRM без загрузки XLS. Для партнёра действует согласованное окно доставки.">
+          <mxGeometry as="geometry" x="20" y="2478" width="3394" height="52" />
+        </mxCell>
+        <mxCell id="annual-note5" parent="3D7FDG2aXA9G618_Kong-1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="Месяцы отсчитываются от старта проекта. Длительности и промежуточные поставки — плановые ориентиры.">
+          <mxGeometry as="geometry" x="20" y="2532" width="3394" height="52" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="6faDem5PxRRIMGQd80wj" name="Roadmap_change">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2424" pageHeight="1488" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rates-title" value="Депозиты банка «Стандарт» · Передача ставок в кол-центры" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="10" width="2100" height="50" />
+        </mxCell>
+        <mxCell id="rates-q1" value="Q1 · М1–М3" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="304" y="70" width="1044" height="48" />
+        </mxCell>
+        <mxCell id="rates-q2" value="Q2 · М4–М6" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontSize=18;fontStyle=1;align=center;rounded=0;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1354" y="70" width="1044" height="48" />
+        </mxCell>
+        <mxCell id="rates-lane0" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="129" width="2100" height="106" />
+        </mxCell>
+        <mxCell id="rates-sys0" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Банк, подрядчик CRM и&lt;br&gt;партнёр">
+          <mxGeometry as="geometry" x="20" y="129" width="274" height="106" />
+        </mxCell>
+        <mxCell id="rates-t14" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t14&quot;&gt;T14&lt;/a&gt; · Согласовать контракты и&lt;br&gt;файлы сверки">
+          <mxGeometry as="geometry" x="308" y="141" width="342" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane1" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="247" width="2100" height="190" />
+        </mxCell>
+        <mxCell id="rates-sys1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сервис депозитов · каталог и&lt;br&gt;ставки">
+          <mxGeometry as="geometry" x="20" y="247" width="274" height="190" />
+        </mxCell>
+        <mxCell id="rates-t1" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t1&quot;&gt;T1&lt;/a&gt; · Подбор общих ставок">
+          <mxGeometry as="geometry" x="658" y="259" width="377" height="78" />
+        </mxCell>
+        <mxCell id="rates-t2" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t2&quot;&gt;T2&lt;/a&gt; · API ставок для CRM">
+          <mxGeometry as="geometry" x="1043" y="259" width="342" height="78" />
+        </mxCell>
+        <mxCell id="rates-t3" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t3&quot;&gt;T3&lt;/a&gt; · Импорт каталога и надёжная передача желаемых версий">
+          <mxGeometry as="geometry" x="833" y="343" width="605" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane2" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="449" width="2100" height="106" />
+        </mxCell>
+        <mxCell id="rates-sys2" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Банковская шина Kafka">
+          <mxGeometry as="geometry" x="20" y="449" width="274" height="106" />
+        </mxCell>
+        <mxCell id="rates-t10" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t10&quot;&gt;T10&lt;/a&gt; · Топик выгрузок и права Kafka">
+          <mxGeometry as="geometry" x="658" y="461" width="482" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane3" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="567" width="2100" height="274" />
+        </mxCell>
+        <mxCell id="rates-sys3" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Сервис депозитов · доставка&lt;br&gt;и сверка">
+          <mxGeometry as="geometry" x="20" y="567" width="274" height="274" />
+        </mxCell>
+        <mxCell id="rates-t13" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t13&quot;&gt;T13&lt;/a&gt; · Доставлять целые группы по очереди через outbox">
+          <mxGeometry as="geometry" x="868" y="579" width="587" height="78" />
+        </mxCell>
+        <mxCell id="rates-t11" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t11&quot;&gt;T11&lt;/a&gt; · Сверка двух отчётов и исправление">
+          <mxGeometry as="geometry" x="1498" y="579" width="430" height="78" />
+        </mxCell>
+        <mxCell id="rates-t4" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t4&quot;&gt;T4&lt;/a&gt; · Выгрузка CSV из Kafka на SFTP">
+          <mxGeometry as="geometry" x="746" y="663" width="954" height="78" />
+        </mxCell>
+        <mxCell id="rates-t12" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t12&quot;&gt;T12&lt;/a&gt; · Кандидаты сверки и история отчётов">
+          <mxGeometry as="geometry" x="1078" y="747" width="412" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane4" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="853" width="2100" height="106" />
+        </mxCell>
+        <mxCell id="rates-sys4" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="CRM банковского кол-центра">
+          <mxGeometry as="geometry" x="20" y="853" width="274" height="106" />
+        </mxCell>
+        <mxCell id="rates-t5" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t5&quot;&gt;T5&lt;/a&gt; · Вызов API каталога из CRM">
+          <mxGeometry as="geometry" x="1008" y="865" width="552" height="78" />
+        </mxCell>
+        <mxCell id="rates-t6" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t6&quot;&gt;T6&lt;/a&gt; · Подбор ставки на экране&lt;br&gt;оператора">
+          <mxGeometry as="geometry" x="1568" y="865" width="360" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane5" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="971" width="2100" height="106" />
+        </mxCell>
+        <mxCell id="rates-sys5" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Система партнёрского&lt;br&gt;кол-центра">
+          <mxGeometry as="geometry" x="20" y="971" width="274" height="106" />
+        </mxCell>
+        <mxCell id="rates-t7" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t7&quot;&gt;T7&lt;/a&gt; · Настроить права SFTP">
+          <mxGeometry as="geometry" x="658" y="983" width="342" height="78" />
+        </mxCell>
+        <mxCell id="rates-t8" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t8&quot;&gt;T8&lt;/a&gt; · Импорт пакетов, квитанции и полные отчёты">
+          <mxGeometry as="geometry" x="1008" y="983" width="692" height="78" />
+        </mxCell>
+        <mxCell id="rates-t9" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t9&quot;&gt;T9&lt;/a&gt; · Поиск и свежесть ставок">
+          <mxGeometry as="geometry" x="1708" y="983" width="342" height="78" />
+        </mxCell>
+        <mxCell id="rates-lane6" parent="1" vertex="1" style="shape=rect;fillColor=#fff2cc;strokeColor=none;fontSize=24;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="">
+          <mxGeometry as="geometry" x="304" y="1089" width="2100" height="106" />
+        </mxCell>
+        <mxCell id="rates-sys6" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontSize=18;" value="Эксплуатация и совместная&lt;br&gt;приёмка">
+          <mxGeometry as="geometry" x="20" y="1089" width="274" height="106" />
+        </mxCell>
+        <mxCell id="rates-t15" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t15&quot;&gt;T15&lt;/a&gt; · Мониторинг, начальная загрузка и сверка">
+          <mxGeometry as="geometry" x="1620" y="1101" width="493" height="78" />
+        </mxCell>
+        <mxCell id="rates-t16" parent="1" vertex="1" style="shape=rect;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;rounded=0;" value="&lt;a href=&quot;roadmap-tasks.md#t16&quot;&gt;T16&lt;/a&gt; · Приёмка&lt;br&gt;ставок">
+          <mxGeometry as="geometry" x="2128" y="1101" width="184" height="78" />
+        </mxCell>
+        <mxCell id="rates-notes" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;" value="Зависимости и условия перехода · &lt;a href=&quot;roadmap-tasks.md&quot;&gt;Общий список задач&lt;/a&gt;">
+          <mxGeometry as="geometry" x="20" y="1207" width="2100" height="44" />
+        </mxCell>
+        <mxCell id="rates-note0" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="После T14 команды параллельно готовят каталог, Kafka и SFTP. T4 начинает с тестового сообщения. T5 разрабатывают по контракту, затем проверяют с T2 и экраном T6.">
+          <mxGeometry as="geometry" x="20" y="1252" width="2374" height="52" />
+        </mxCell>
+        <mxCell id="rates-note1" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="К концу М2 для T1 нужна тестовая публикация из T19. К концу М3 для T3 нужна точка приёма команд T13. Сквозной тест выгрузки объединяет T3, T13, T10, T4, T7 и импорт T8.">
+          <mxGeometry as="geometry" x="20" y="1306" width="2374" height="52" />
+        </mxCell>
+        <mxCell id="rates-note2" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="В T11 два последовательных тестовых отчёта T8 проверяют с помощью T12 и T13. Результат совпавшего отчёта поступает в T9. Мониторинг и инструкции T15 готовят параллельно.">
+          <mxGeometry as="geometry" x="20" y="1360" width="2374" height="52" />
+        </mxCell>
+        <mxCell id="rates-note3" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=18;strokeColor=none;fillColor=none;" value="В конце М5 и начале М6 после проверки T11 выполняют начальную загрузку T15 и подтверждают результат у партнёра. После T6, T9 и T15 обе команды проводят T16. Завершение T16 позволяет принять решение о выпуске в T26.">
+          <mxGeometry as="geometry" x="20" y="1414" width="2374" height="52" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
